@@ -1,0 +1,13 @@
+.*
+!.gitignore
+!.nojekyll
+*.json
+*.pem
+*.key
+*.log
+*.bak
+*.pkg.tar.*
+rclone.conf
+**/backups/
+**/diagnostics/
+**/rollback/
